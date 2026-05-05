@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv
+
+# Environment — NEVER commit real credentials
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Output files
+output/car_urls.csv
+car_urls.csv
+*.csv
+
+# Debug screenshots from login.py
+before_login_click.png
+error_screenshot.png
+*.png
+
+# Logs
+*.log
